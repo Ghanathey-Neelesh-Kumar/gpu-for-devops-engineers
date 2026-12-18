@@ -1,0 +1,11 @@
+# Local credentials and keys
+*.pem
+*.key
+.env
+.aws/
+# Python environments and build outputs
+gpu-env/
+.venv/
+__pycache__/
+*.py[cod]
+vector-add
